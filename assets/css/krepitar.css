@@ -649,3 +649,5 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .revelar:nth-child(4) { animation-delay: .35s; }
   @keyframes revelar { to { opacity: 1; transform: none; } }
 }
+/* Catálogo público de merchandising textil */
+.merch-catalogo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.merch-ficha{overflow:hidden;border:1px solid var(--borde);border-radius:var(--radio);background:var(--fondo)}.merch-foto{display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden;background:#f7f4f0}.merch-foto img{width:100%;height:100%;padding:10%;object-fit:contain}.merch-info{padding:1.4rem}.merch-info h2{font-family:var(--titulo);font-size:var(--t-h3);line-height:1.1;margin:.35rem 0 1rem}.merch-pedido{background:var(--negro);color:var(--hueso)}.merch-pedido .seccion-intro{max-width:62ch}@media(max-width:900px){.merch-catalogo{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.merch-catalogo{grid-template-columns:1fr}.merch-foto{aspect-ratio:1/1}}
